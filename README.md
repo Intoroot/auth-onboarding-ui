@@ -2,6 +2,8 @@
 
 Free, open-source sign-in and onboarding screens built with React, TypeScript and Tailwind CSS. It is frontend only: requests are simulated, so no accounts are created and nothing is sent.
 
+**[Try the live demo](https://auth-onboarding-ui.demo-intoroot.workers.dev)**
+
 ![The sign-in screen in the dark theme](screenshots/sign-in-dark.png)
 
 ## Features
