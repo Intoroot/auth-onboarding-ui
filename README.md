@@ -78,6 +78,7 @@ Any valid email, password and six-digit code work. These show the errors:
 Replace the functions in `src/lib/mockApi.ts` with your own requests. Throw an `Error` with a clear message and the form shows it. Loading states already work.
 
 - Check every value again on your server. The checks here only help people fill in the form.
+- Protect your data on your server. Every screen here, including onboarding, opens from its address without signing in.
 - Limit how often someone can try a password or a code.
 - Show the same message whether or not an email has an account, if you want to keep that private. The sample "already used" error does not.
 - Set `appUrl` in `src/config.ts` to the address of your app.
